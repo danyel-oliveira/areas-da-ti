@@ -55,6 +55,7 @@ O **Áreas da TI** é um site informativo desenvolvido como projeto acadêmico p
    ```bash
    git clone https://github.com/seu-usuario/areas-da-ti.git
    ```
+   https://danyel-oliveira.github.io/areas-da-ti/
 
 2. **Abra o projeto no seu editor** (ex: VS Code).
 
